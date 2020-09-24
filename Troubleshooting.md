@@ -1,5 +1,3 @@
-# Troubleshooting Tips
-
 ## SocketException
 If you see the following exception:
 
