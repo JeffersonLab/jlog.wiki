@@ -19,7 +19,9 @@ If you see the following error:
 
 `java.lang.NoClassDefFoundError: javax/xml/bind/DatatypeConverter`
 
-It might be due to version of Java used.  With Java 9 and Beyond JAXB (XML) is not included by default with Java.  You'll have to download it separately.  See:
+This should only happen if you are using older version of jlog.  Use jlog 4.0.0 or newer or use Java 8 or earlier.
+
+This error depends on the version of Java used.  With Java 9 and Beyond JAXB (XML) is not included by default with Java.  You'll have to download it separately.  See:
 
 [Stackoverflow.com](https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdeffounderror-javax-xml-bind-jaxbexception-in-j)
 
