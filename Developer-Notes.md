@@ -7,3 +7,7 @@ In order to execute the Gradle _publishMavenPublicationToOSSRHRepository_ task y
 * signing.keyId
 * signing.password
 * signing.secretKeyRingFile
+
+# Update Javadocs
+
+Make sure to update the gh-pages branch in the repo with the latest Javadocs.  If you want to get fancy, create new directory for each version so history of API docs is maintained and an index.html can be used to select version.
