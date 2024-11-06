@@ -1,3 +1,6 @@
+- [Command Line Checks](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#command-line-checks)
+- [Errors/Exceptions](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#errorsexceptions)
+---
 ## Command Line Checks
 ### Client Certificate Expiration
 ```
@@ -16,27 +19,11 @@ curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
 ## Errors/Exceptions
 Watch logging output of JLog for exceptions.
 
-### ProtocolException
-If you see:
-`java.net.ProtocolException: Server rejected operation`
-
-You may be trying to use a version of jlog older than version 5.1.0 to submit log entries to newer RHEL9 log server.
-
 ### UnsupportedClassVersionError
 If you see:
 `java.lang.UnsupportedClassVersionError: ... has been compiled by a more recent version of the Java Runtime (class file version ...`
 
 You may be trying to use a version of the Java runtime that is older the jlog library was compiled with.
-
-### SocketException
-If you see:
-`java.net.SocketException: Software caused connection abort: recv failed`
-
-OR
-
-`java.net.SocketException: Software caused connection abort: socket write error`
-
-It might be that your client certificate is expired.  See: [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-expiration)
 
 ### NoClassDefFoundError
 If you see:
@@ -50,3 +37,19 @@ This error depends on the version of Java used.  With Java 9 and Beyond JAXB (XM
 [Stackoverflow.com](https://stackoverflow.com/questions/43574426/how-to-resolve-java-lang-noclassdeffounderror-javax-xml-bind-jaxbexception-in-j)
 
 Turns out that we only need the javax.xml.bind.DatatypeConverter class for base 64 decoding of certificates and Java 8 introduced a new Base64 utility class.   So we can break compatibility with older Java by using the new class or we can create two separate builds - one for pre-Java 8 and one for post-Java 8.  Or we can just leave it as is for now and you'll just need to download a new Jar file or use Java EE if using Java 11 (Java 9 and 10 can use flag --add-modules java.xml.bind since the module IS actually included, just disabled by default).   What we've done is starting with jlog 4.0.0 the javax.xml.bind dependency was dropped and replaced with Java 8 Base64 class dependency.
+
+### ProtocolException
+If you see:
+`java.net.ProtocolException: Server rejected operation`
+
+You may be trying to use a version of jlog older than version 5.1.0 to submit log entries to newer RHEL9 log server.
+
+### SocketException
+If you see:
+`java.net.SocketException: Software caused connection abort: recv failed`
+
+OR
+
+`java.net.SocketException: Software caused connection abort: socket write error`
+
+It might be that your client certificate is expired.  See: [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-expiration)
