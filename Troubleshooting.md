@@ -1,5 +1,7 @@
 - [Command Line Checks](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#command-line-checks)
 - [Errors/Exceptions](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#errorsexceptions)
+  - [UnsupportedClassVersionError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#unsupportedclassversionerror)
+  - [NoClassDefFoundError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#noclassdeffounderror)
 ---
 ## Command Line Checks
 ### Client Certificate Expiration
