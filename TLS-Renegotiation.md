@@ -15,9 +15,9 @@ Early implementations of TLS Renegotiation attempted to minimize back and forth 
 
 An HTTP/1.1 Expect header was introduced to help with the cache overflow problem.
 
-Starting with TLSv1.3 Renegotiation is not supported.  TLSv1.3 introduced Post-Handshake Authentication (HPA), which supersedes use of TLS Renegotiation, but this does not play nice with Java and HTTP/2.
+TLSv1.3 introduced Post-Handshake Authentication (HPA), which supersedes use of TLS Renegotiation, but this does not play nice with Java and HTTP/2.
 
 
 Other common issues that may get in the way while troubleshooting:
  - The client cert expires periodically
- - The client cert key size (encryption) may be too weak with a newer more strict logbook server (this was the case this time)
+ - The client cert key size (encryption) may be too weak with a newer more strict logbook server
