@@ -27,6 +27,7 @@ Watch logging output of JLog for exceptions.
 
 ### UnsupportedClassVersionError
 If you see:
+
 `java.lang.UnsupportedClassVersionError: ... has been compiled by a more recent version of the Java Runtime (class file version ...`
 
 You may be trying to use a version of the Java runtime that is older the jlog library was compiled with.
@@ -46,12 +47,14 @@ Turns out that we only need the javax.xml.bind.DatatypeConverter class for base 
 
 ### ProtocolException
 If you see:
+
 `java.net.ProtocolException: Server rejected operation`
 
 You may be trying to use a version of jlog older than version 5.1.0 to submit log entries to newer RHEL9 log server.
 
 ### SocketException
 If you see:
+
 `java.net.SocketException: Software caused connection abort: recv failed`
 
 OR
