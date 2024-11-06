@@ -25,7 +25,7 @@ OR
 
 `java.net.SocketException: Software caused connection abort: socket write error`
 
-It might be that your client certificate is expired.  See: [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting/_edit#client-certificate-expiration)
+It might be that your client certificate is expired.  See: [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-expiration)
 
 
 
