@@ -1,7 +1,7 @@
 ## Overview
-TLS Renegotiation is a feature of [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) that allows a both sides of a secure connection to renegotiate the terms.  This feature is one of the most problematic and fragile parts of TLS and was completely removed in the latest version, TLSv1.3.   However, the Logbook server relies on this feature to function.
+TLS Renegotiation is a feature of [TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) that allows a both sides of a secure connection to renegotiate the terms.  This feature is one of the most problematic and fragile parts of TLS and was completely removed in the latest version, TLSv1.3.   However, the Logbook server relies on this feature to function.   It may be possible to use the new TLSv1.3 Post-Handshake Authentication (PHA) instead at some point in the future, but at the moment it appears poorly supported.
 
-Problems relating to it seem to crop up with every Logbook server or client upgrade.  TLS Renegotiation is needed to allow the logbook server to use one-way TLS for most of the server, but allow two-way TLS for a single resource path (/incoming).  TLS Renegotiation occurs when a TLS session upgrades from one-way to two-way.  In summary:
+Problems relating to Renegotiation seem to crop up with every Logbook server or client upgrade.  Renegotiation is needed to allow the logbook server to use one-way TLS for most of the server, but allow two-way TLS for a single resource path (/incoming).  TLS Renegotiation occurs when a TLS session upgrades from one-way to two-way.  In summary:
 
  - To submit a log entry an HTTP PUT request is sent to the logbooks server at path /incoming
  - To ensure only authorized users are making log entries the PUT request is required to be done using two-way TLS (with client certificates)
