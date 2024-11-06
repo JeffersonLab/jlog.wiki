@@ -1,4 +1,21 @@
-## SocketException
+## Command Line Checks
+### Client Certificate Expiration
+```
+cat ~/.elogcert | openssl x509 -noout -dates
+```
+
+**Note**: An admin can check logbook server log for:
+
+`Certificate Verification: Error (10): certificate has expired`
+
+### Client Certificate Authentication
+```
+curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
+```
+
+## Exceptions
+
+### SocketException
 If you see the following exception:
 
 `java.net.SocketException: Software caused connection abort: recv failed`
@@ -7,15 +24,11 @@ OR
 
 `java.net.SocketException: Software caused connection abort: socket write error`
 
-It might be that your client certificate is expired.  Check the file in your ACE home directory with command:
+It might be that your client certificate is expired.  See: [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting/_edit#client-certificate-expiration)
 
-`cat .elogcert | openssl x509 -noout -dates`
 
-Alternatively an admin can check logbook server log for:
 
-`Certificate Verification: Error (10): certificate has expired`
-
-## NoClassDefFoundError
+### NoClassDefFoundError
 
 If you see the following error:
 
