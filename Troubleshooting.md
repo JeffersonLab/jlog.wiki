@@ -28,7 +28,7 @@ Watch logging output of JLog for exceptions.
 ### UnsupportedClassVersionError
 If you see:
 
-`java.lang.UnsupportedClassVersionError: ... has been compiled by a more recent version of the Java Runtime (class file version ...`
+`java.lang.UnsupportedClassVersionError: ...has been compiled by a more recent version of the Java Runtime...`
 
 You may be trying to use a version of the Java runtime that is older the jlog library was compiled with.
 
