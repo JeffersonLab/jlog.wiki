@@ -1,7 +1,11 @@
 - [Command Line Checks](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#command-line-checks)
+  - [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-expiration)
+  - [Client Certificate Authentication](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-authentication)
 - [Errors/Exceptions](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#errorsexceptions)
   - [UnsupportedClassVersionError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#unsupportedclassversionerror)
   - [NoClassDefFoundError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#noclassdeffounderror)
+  - [ProtocolException](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#protocolexception)
+  - [SocketException](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#socketexception)
 ---
 ## Command Line Checks
 ### Client Certificate Expiration
