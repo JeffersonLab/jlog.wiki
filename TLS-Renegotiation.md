@@ -13,7 +13,7 @@ Renegotiation is needed to allow the logbook server to use one-way TLS for most 
 ## Details
 TLS Renegotiation is a very dark seedy corner of TLS and results in a two-step process. The exact details of how this works changes depending on TLS version, HTTP version, and server and client versions (Apache httpd server and Java client libraries).
 
-Early implementations of TLS Renegotiation attempted to minimize back and forth requests by simply holding the original PUT request in a cache server side while the renegotiation occurred.  This turned out to be very problematic because the request could be very large and [overflow the server cache/buffer](https://stackoverflow.com/questions/14281628/ssl-renegotiation-with-client-certificate-causes-server-buffer-overflow/15394058#15394058). 
+Early implementations of TLS Renegotiation attempted to minimize back and forth requests by simply holding the original request in a cache server side while the renegotiation occurred.  This turned out to be very problematic because the request could be very large and [overflow the server cache/buffer](https://stackoverflow.com/questions/14281628/ssl-renegotiation-with-client-certificate-causes-server-buffer-overflow/15394058#15394058). 
 
 An HTTP/1.1 Expect header was introduced to help with the cache overflow problem.
 
