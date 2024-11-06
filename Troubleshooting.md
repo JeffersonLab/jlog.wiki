@@ -18,6 +18,8 @@ cat ~/.elogcert | openssl x509 -noout -dates
 
 `Certificate Verification: Error (10): certificate has expired`
 
+You can renew and download a certificate at: `https://logbooks.jlab.org/user/` **Username** `/certificates`
+
 ### Client Certificate Authentication
 ```
 curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
