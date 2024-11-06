@@ -1,6 +1,7 @@
 - [Command Line Checks](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#command-line-checks)
   - [Client Certificate Expiration](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-expiration)
   - [Client Certificate Authentication](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#client-certificate-authentication)
+  - [Advanced TLS Debug](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#advanced-tls-debug)
 - [Errors/Exceptions](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#errorsexceptions)
   - [UnsupportedClassVersionError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#unsupportedclassversionerror)
   - [NoClassDefFoundError](https://github.com/JeffersonLab/jlog/wiki/Troubleshooting#noclassdeffounderror)
@@ -20,6 +21,13 @@ cat ~/.elogcert | openssl x509 -noout -dates
 ### Client Certificate Authentication
 ```
 curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
+```
+
+### Advanced TLS Debug
+```
+openssl s_client -cert ~./.elogcert -connect logbooks.jlab.org:443
+...
+GET /incoming HTTP/1.1
 ```
 
 ## Errors/Exceptions
