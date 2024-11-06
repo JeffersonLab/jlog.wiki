@@ -14,6 +14,7 @@ curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
 ```
 
 ## Exceptions
+Watch logging output of JLog for exceptions.
 
 ### SocketException
 If you see the following exception:
