@@ -27,7 +27,7 @@ curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
 ```
 openssl s_client -cert ~./.elogcert -connect logbooks.jlab.org:443
 ...
-GET /incoming HTTP/1.1
+GET /authtest HTTP/1.1
 ```
 
 ## Errors/Exceptions
