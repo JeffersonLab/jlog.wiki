@@ -23,3 +23,5 @@ TLSv1.3 introduced Post-Handshake Authentication (HPA), which supersedes use of 
 Other common issues that may get in the way while troubleshooting:
  - The client cert expires periodically
  - The client cert key size (encryption) may be too weak with a newer more strict logbook server
+
+**Note**: It may be possible to avoid renegotiation all-together if a totally separate virtual host was configured on the server.  For example, if there was a `upload.logbooks.jlab.org` with a totally independent TLS certificate, then renegotiation would be avoided.  This would cost an additional TLS cert though, and would likely result in technically two separate logbook server apps, instead of one.
