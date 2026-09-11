@@ -27,7 +27,7 @@ curl --cert ~/.elogcert https://logbooks.jlab.org/authtest/
 
 ### Advanced TLS Debug
 ```
-openssl s_client -cert ~./.elogcert -connect logbooks.jlab.org:443
+openssl s_client -cert ~/.elogcert -connect logbooks.jlab.org:443
 ...
 GET /authtest HTTP/1.1
 ```
